@@ -1,0 +1,16 @@
+/* Только глобальный сброс. Все стили компонентов - в styles/app.module.css */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
